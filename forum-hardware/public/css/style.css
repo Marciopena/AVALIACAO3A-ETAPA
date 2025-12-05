@@ -1,0 +1,290 @@
+/* ============================
+   RESET
+============================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, Arial, sans-serif;
+}
+
+body {
+    background: #fafafa;
+    color: #222;
+}
+
+/* ============================
+   NAVBAR
+============================ */
+.navbar {
+    width: 100%;
+    background: #fff;
+    border-bottom: 1px solid #ddd;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.nav-logo {
+    font-size: 22px;
+    font-weight: bold;
+    color: #333;
+}
+
+.nav-links a {
+    margin-left: 16px;
+    font-size: 15px;
+    color: #0095f6;
+    text-decoration: none;
+}
+
+/* ============================
+   AUTH PAGES
+============================ */
+.auth-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 380px;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+.auth-card h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.auth-switch {
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* ============================
+   FORMS
+============================ */
+.form label {
+    margin-top: 12px;
+    display: block;
+    font-size: 14px;
+}
+
+.form input,
+.form select,
+.form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.form textarea {
+    min-height: 70px;
+    resize: vertical;
+}
+
+.btn-primary {
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px;
+    background: #0095f6;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-secondary {
+    padding: 8px 12px;
+    background: #e4e4e4;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* ============================
+   ALERTS
+============================ */
+.alert {
+    padding: 10px;
+    border-radius: 4px;
+    margin-bottom: 12px;
+    font-size: 14px;
+}
+
+.alert.error {
+    background: #ffe5e5;
+    border: 1px solid #ff6b6b;
+}
+
+.alert.success {
+    background: #e5ffe5;
+    border: 1px solid #4caf50;
+}
+
+/* ============================
+   FEED
+============================ */
+.feed-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 30px auto;
+}
+
+.new-post-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.posts-list {
+    margin-top: 20px;
+}
+
+.post-card {
+    background: #fff;
+    border: 1px solid #ddd;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    padding: 10px;
+}
+
+.post-avatar img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.avatar-placeholder {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    background: #bbb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    font-weight: bold;
+}
+
+.post-user-info {
+    margin-left: 10px;
+}
+
+.post-username {
+    font-weight: bold;
+}
+
+.post-content {
+    padding: 10px;
+    font-size: 15px;
+}
+
+.post-actions {
+    padding: 10px;
+    display: flex;
+    align-items: center;
+}
+
+.btn-like {
+    background: none;
+    border: none;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.btn-like.liked {
+    color: red;
+}
+
+.like-count {
+    margin-left: 8px;
+    font-size: 14px;
+}
+
+/* ============================
+   PROFILE
+============================ */
+.profile-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.profile-card {
+    width: 100%;
+    max-width: 450px;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.profile-avatar img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* ============================
+   SEARCH
+============================ */
+.search-container {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+.search-card {
+    width: 100%;
+    max-width: 450px;
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.user-row {
+    display: flex;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid #eee;
+}
+
+.user-row-avatar img {
+    width: 42px;
+    height: 42px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.user-row-info {
+    flex: 1;
+    margin-left: 10px;
+}
